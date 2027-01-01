@@ -1,6 +1,6 @@
 {
   "require": {
-    "phpunit/phpunit": "^11.5"
+    "phpunit/phpunit": "^13.5"
   },
   "config": {
     "sort-packages": true
